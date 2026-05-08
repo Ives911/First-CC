@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command *)",
+      "PowerShell(python C:\\\\Users\\\\Administrator\\\\First-CC\\\\pomodoro.py)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(& \"C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\" C:\\\\Users\\\\Administrator\\\\First-CC\\\\pomodoro.py)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(winget install *)",
+      "PowerShell(git *)",
+      "PowerShell(git config *)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); Set-Location \"C:\\\\Users\\\\Administrator\\\\First-CC\"; git status)",
+      "PowerShell(gh *)",
+      "PowerShell(gh auth *)"
+    ]
+  }
+}
